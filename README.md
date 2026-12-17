@@ -15,6 +15,10 @@ During the design process, I kept all SMD components outside the antenna loop on
 | R1 | Resistor | 47 Ohm | R_0603_1608Metric | 1 |
 | C1 | Capacitor | 220nF | C_0603_1608Metric | 1 |
 
+**JLCPCB Quote (5 pcs, 2-layer, blue soldermask):**
+* **PCB only:** ~$2.00 (+ ~$4–7 shipping)
+* **With Economic PCBA (single-sided assembly):** $18.00–$24.00 (+ ~$4–7 shipping)
+
 ### Screenshots
 
 #### 3D Back / PCB 2D / Schematic 
